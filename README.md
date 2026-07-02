@@ -33,7 +33,7 @@ The dataset is the NLTK `twitter_samples` corpus — 5 000 positive and 5 000 ne
 
 ```bash
 # 1. clone the repo
-git clone https://github.com/<your-username>/tweet-sentiment-analyzer.git
+git clone https://github.com/MihailoPesic/tweet-sentiment-analyzer.git
 cd tweet-sentiment-analyzer
 
 # 2. create a virtual environment (optional but recommended)
